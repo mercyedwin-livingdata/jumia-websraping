@@ -69,7 +69,7 @@ Notes
 GitHub Repository
 
 You can view or download the full project here:
-https://github.com/your-username/jumia-webscraping
+https://github.com/mercyedwin-livingdata/jumia-webscraping
 
 Author
 
